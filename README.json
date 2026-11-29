@@ -19,7 +19,7 @@
             "open_issues": 209,
             "owner": "outsourc-e",
             "repo": "hermes-workspace",
-            "stars": 6857,
+            "stars": 6859,
             "topics": [
               "agent-ui",
               "ai-workspace",
@@ -48,7 +48,7 @@
             "open_issues": 13,
             "owner": "wondelai",
             "repo": "skills",
-            "stars": 2812,
+            "stars": 2819,
             "topics": [
               "agent-skills",
               "ai-skills",
@@ -88,11 +88,11 @@
             "id": 1024554267,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:04:09Z",
-            "open_issues": 55044,
+            "last_commit": "2026-11-29T18:43:56Z",
+            "open_issues": 54569,
             "owner": "NousResearch",
             "repo": "hermes-agent",
-            "stars": 266727,
+            "stars": 266972,
             "topics": [
               "ai",
               "ai-agent",
@@ -123,11 +123,11 @@
             "id": 1024554267,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:04:09Z",
-            "open_issues": 55044,
+            "last_commit": "2026-11-29T18:43:56Z",
+            "open_issues": 54569,
             "owner": "NousResearch",
             "repo": "hermes-agent",
-            "stars": 266727,
+            "stars": 266972,
             "topics": [
               "ai",
               "ai-agent",
@@ -162,7 +162,7 @@
             "open_issues": 138,
             "owner": "NousResearch",
             "repo": "hermes-agent-self-evolution",
-            "stars": 5792,
+            "stars": 5799,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -183,7 +183,7 @@
             "open_issues": 143,
             "owner": "NousResearch",
             "repo": "hermes-paperclip-adapter",
-            "stars": 2081,
+            "stars": 2083,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -254,7 +254,7 @@
                 "open_issues": 6,
                 "owner": "sergebulaev",
                 "repo": "linkedin-skills",
-                "stars": 6268,
+                "stars": 6287,
                 "topics": [
                   "agent-skill",
                   "agent-skills",
@@ -292,11 +292,11 @@
                 "id": 1258301311,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T08:58:29Z",
-                "open_issues": 50,
+                "last_commit": "2026-11-29T15:58:48Z",
+                "open_issues": 54,
                 "owner": "rlaope",
                 "repo": "oh-my-hermes",
-                "stars": 6156,
+                "stars": 6199,
                 "topics": [
                   "agent",
                   "ai",
@@ -327,7 +327,7 @@
                 "open_issues": 7,
                 "owner": "ilyautov",
                 "repo": "humanizer-ru",
-                "stars": 620,
+                "stars": 624,
                 "topics": [
                   "agent-skills",
                   "ai-detection",
@@ -369,7 +369,7 @@
                 "open_issues": 7,
                 "owner": "Romanescu11",
                 "repo": "hermes-skill-factory",
-                "stars": 570,
+                "stars": 569,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.742Z"
@@ -390,7 +390,7 @@
                 "open_issues": 1,
                 "owner": "42-evey",
                 "repo": "hermes-plugins",
-                "stars": 559,
+                "stars": 560,
                 "topics": [
                   "ai-agent",
                   "autonomous-agent",
@@ -417,7 +417,7 @@
                 "open_issues": 2,
                 "owner": "Cranot",
                 "repo": "super-hermes",
-                "stars": 519,
+                "stars": 520,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.742Z"
@@ -438,7 +438,7 @@
                 "open_issues": 11,
                 "owner": "witt3rd",
                 "repo": "oh-my-hermes",
-                "stars": 403,
+                "stars": 404,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:07.742Z"
@@ -522,7 +522,7 @@
                 "open_issues": 0,
                 "owner": "Lethe044",
                 "repo": "hermes-life-os",
-                "stars": 246,
+                "stars": 247,
                 "topics": [
                   "habit-tracker",
                   "life-tracking",
@@ -888,7 +888,7 @@
                 "id": 1274400279,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-28T10:01:40Z",
+                "last_commit": "2026-11-29T10:01:58Z",
                 "open_issues": 0,
                 "owner": "RobinBeraud",
                 "repo": "hermes-skills",
@@ -1160,13 +1160,13 @@
               "description": "by duruonanni - Three community-vetted skills: feishu-document-api (programmatic Feishu/Lark document creation), feishu-response-format (Feishu response formatting with 3 table schemes, Card JSON 2.0, Markdown compatibility, 53 tests), and hermes-memory-maintenance (MEMORY.md/USER.md audit and drift recovery). Codex-audited.",
               "children": [],
               "repo_info": {
-                "archived": false,
+                "archived": true,
                 "description": "Community-vetted Hermes Agent skills — feishu-document-api + hermes-memory-maintenance. Audited by Codex (GPT 5.5).",
                 "homepage": null,
                 "id": 1260256830,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-06-12T08:17:37Z",
+                "last_commit": "2026-11-29T15:39:37Z",
                 "open_issues": 0,
                 "owner": "duruonanni",
                 "repo": "hermes-skill-kit",
@@ -1276,7 +1276,7 @@
                 "id": 1287733195,
                 "language": "Shell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-26T19:30:35Z",
+                "last_commit": "2026-11-29T16:47:53Z",
                 "open_issues": 1,
                 "owner": "nika-open",
                 "repo": "nika-plugins",
@@ -1399,7 +1399,7 @@
                 "id": 1310484098,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-08-01T22:05:03Z",
+                "last_commit": "2026-11-28T21:49:46Z",
                 "open_issues": 0,
                 "owner": "schedulala",
                 "repo": "schedulala-agent",
@@ -1635,11 +1635,11 @@
                 "id": 1223170290,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:04:44Z",
-                "open_issues": 1496,
+                "last_commit": "2026-11-29T18:04:47Z",
+                "open_issues": 1491,
                 "owner": "nexu-io",
                 "repo": "open-design",
-                "stars": 109989,
+                "stars": 110180,
                 "topics": [
                   "agent-skills",
                   "ai-design",
@@ -1678,10 +1678,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-31T04:32:44Z",
-                "open_issues": 78,
+                "open_issues": 79,
                 "owner": "mukul975",
                 "repo": "Anthropic-Cybersecurity-Skills",
-                "stars": 36893,
+                "stars": 36929,
                 "topics": [
                   "ai-agents",
                   "claude-code",
@@ -1719,11 +1719,11 @@
                 "id": 1171833693,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T11:03:01Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T13:13:13Z",
+                "open_issues": 1,
                 "owner": "Agents365-ai",
                 "repo": "drawio-skill",
-                "stars": 10971,
+                "stars": 11024,
                 "topics": [
                   "agent-skills",
                   "architecture",
@@ -1765,7 +1765,7 @@
                 "open_issues": 13,
                 "owner": "wondelai",
                 "repo": "skills",
-                "stars": 2812,
+                "stars": 2819,
                 "topics": [
                   "agent-skills",
                   "ai-skills",
@@ -1803,7 +1803,7 @@
                 "open_issues": 8,
                 "owner": "ZeroPointRepo",
                 "repo": "youtube-skills",
-                "stars": 1242,
+                "stars": 1244,
                 "topics": [
                   "agent-skills",
                   "clawdbot",
@@ -1856,7 +1856,7 @@
                 "id": 1119669000,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-25T00:31:32Z",
+                "last_commit": "2026-11-29T17:38:53Z",
                 "open_issues": 7,
                 "owner": "ReinaMacCredy",
                 "repo": "maestro",
@@ -1900,7 +1900,7 @@
                 "open_issues": 4,
                 "owner": "Xquik-dev",
                 "repo": "x-twitter-scraper",
-                "stars": 227,
+                "stars": 229,
                 "topics": [
                   "agent-skill",
                   "claude-code",
@@ -1942,7 +1942,7 @@
                 "open_issues": 3,
                 "owner": "Infrasity-Labs",
                 "repo": "dev-gtm-claude-skills",
-                "stars": 189,
+                "stars": 193,
                 "topics": [
                   "ai-citation",
                   "ai-visibility",
@@ -1971,7 +1971,7 @@
                 "open_issues": 25,
                 "owner": "tinyhumansai",
                 "repo": "tiny.place",
-                "stars": 146,
+                "stars": 147,
                 "topics": [
                   "agents",
                   "ai-agents",
@@ -2003,7 +2003,7 @@
                 "open_issues": 12,
                 "owner": "black-forest-labs",
                 "repo": "skills",
-                "stars": 140,
+                "stars": 141,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -2050,8 +2050,8 @@
                 "id": 1285643256,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:42:43Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T13:37:15Z",
+                "open_issues": 0,
                 "owner": "plasma-ai",
                 "repo": "wiki",
                 "stars": 108,
@@ -2419,7 +2419,7 @@
                 "open_issues": 3,
                 "owner": "remoet-labs",
                 "repo": "agent-skills",
-                "stars": 7,
+                "stars": 8,
                 "topics": [
                   "agent-skills",
                   "agentskills",
@@ -2448,11 +2448,11 @@
                 "id": 1239996824,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T17:13:34Z",
+                "last_commit": "2026-11-29T09:18:53Z",
                 "open_issues": 2,
                 "owner": "babyblueviper1",
                 "repo": "invinoveritas",
-                "stars": 6,
+                "stars": 7,
                 "topics": [
                   "agent",
                   "ai-agents",
@@ -2531,7 +2531,7 @@
                 "id": 1221953945,
                 "language": "JavaScript",
                 "license": "MIT-0",
-                "last_commit": "2026-11-25T22:30:31Z",
+                "last_commit": "2026-11-29T02:05:08Z",
                 "open_issues": 2,
                 "owner": "Ales375",
                 "repo": "zooidfund-skill",
@@ -2657,7 +2657,7 @@
                 "open_issues": 4,
                 "owner": "lingjiuu",
                 "repo": "hermes-dynamic-workflows",
-                "stars": 121,
+                "stars": 122,
                 "topics": [
                   "dynamic-workflows",
                   "hermes-agent",
@@ -2686,7 +2686,7 @@
                 "open_issues": 3,
                 "owner": "8bit64k",
                 "repo": "cronalytics",
-                "stars": 119,
+                "stars": 120,
                 "topics": [
                   "agent",
                   "ai",
@@ -2763,7 +2763,7 @@
                 "open_issues": 2,
                 "owner": "adelinamart",
                 "repo": "robrain",
-                "stars": 90,
+                "stars": 89,
                 "topics": [
                   "agent",
                   "ai-agents",
@@ -2905,7 +2905,7 @@
                 "open_issues": 0,
                 "owner": "FPSUnleashed",
                 "repo": "hermes-codex-skin",
-                "stars": 32,
+                "stars": 33,
                 "topics": [
                   "codex-skin",
                   "desktop-plugin",
@@ -2915,6 +2915,27 @@
                 ]
               },
               "first_seen": "2026-09-02T14:41:41.017Z"
+            },
+            {
+              "node_type": "item",
+              "title": "[beta] agent-analytics-hermes-plugin",
+              "description": "by Agent-Analytics - Native Signals dashboard tab for Hermes with read-only multi-project analytics, explicit timeframe, and theme-aware UI.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Hermes dashboard plugin for Agent Analytics — account connection, project selection, and read-only analytics inside Hermes.",
+                "homepage": null,
+                "id": 1216401140,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-28T10:48:49Z",
+                "open_issues": 1,
+                "owner": "Agent-Analytics",
+                "repo": "agent-analytics-hermes-plugin",
+                "stars": 32,
+                "topics": []
+              },
+              "first_seen": "2026-11-29T18:51:55.664Z"
             },
             {
               "node_type": "item",
@@ -2932,7 +2953,7 @@
                 "open_issues": 17,
                 "owner": "Capslockb",
                 "repo": "hermes-live-discord-agent-plugin",
-                "stars": 24,
+                "stars": 23,
                 "topics": [
                   "discord-bot",
                   "gemini-live",
@@ -3256,6 +3277,39 @@
             },
             {
               "node_type": "item",
+              "title": "[beta] hermes-yandex-search-api",
+              "description": "by akinfold - Yandex Search API plugin: routes Hermes to Yandex and adds a citation-backed generative search tool. Requires a paid Yandex Cloud API key + folder id. MIT, on PyPI.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Yandex Search API plug-in for Hermes Agent",
+                "homepage": "https://pypi.org/project/hermes-yandex-search-api/",
+                "id": 1311502837,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-27T20:57:44Z",
+                "open_issues": 2,
+                "owner": "akinfold",
+                "repo": "hermes-yandex-search-api",
+                "stars": 4,
+                "topics": [
+                  "agent-tools",
+                  "ai-agent",
+                  "generative-search",
+                  "hermes-agent",
+                  "hermes-plugin",
+                  "llm-tools",
+                  "python",
+                  "search-api",
+                  "web-search",
+                  "yandex",
+                  "yandex-search"
+                ]
+              },
+              "first_seen": "2026-08-28T21:15:07.742Z"
+            },
+            {
+              "node_type": "item",
               "title": "[beta] TackMark",
               "description": "by freehul - Visual annotation plugin for Hermes Desktop: load a local page in preview iframe, click elements to drop annotations, send structured feedback (CSS selector + coordinates + note) to AI session — the AI fixes exact element. Cross-origin-safe via fetch + srcdoc injection, smart popover with viewport clamping, URL memory with self-healing fallback. MIT.",
               "children": [],
@@ -3280,39 +3334,6 @@
                   "react",
                   "screenshot",
                   "visual-feedback"
-                ]
-              },
-              "first_seen": "2026-08-28T21:15:07.742Z"
-            },
-            {
-              "node_type": "item",
-              "title": "[beta] hermes-yandex-search-api",
-              "description": "by akinfold - Yandex Search API plugin: routes Hermes to Yandex and adds a citation-backed generative search tool. Requires a paid Yandex Cloud API key + folder id. MIT, on PyPI.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Yandex Search API plug-in for Hermes Agent",
-                "homepage": "https://pypi.org/project/hermes-yandex-search-api/",
-                "id": 1311502837,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-11-27T20:57:44Z",
-                "open_issues": 0,
-                "owner": "akinfold",
-                "repo": "hermes-yandex-search-api",
-                "stars": 3,
-                "topics": [
-                  "agent-tools",
-                  "ai-agent",
-                  "generative-search",
-                  "hermes-agent",
-                  "hermes-plugin",
-                  "llm-tools",
-                  "python",
-                  "search-api",
-                  "web-search",
-                  "yandex",
-                  "yandex-search"
                 ]
               },
               "first_seen": "2026-08-28T21:15:07.742Z"
@@ -3917,7 +3938,7 @@
                 "open_issues": 1,
                 "owner": "bergside",
                 "repo": "typeui",
-                "stars": 2284,
+                "stars": 2286,
                 "topics": [
                   "agent-skills",
                   "ai",
@@ -3951,8 +3972,8 @@
                 "id": 1317304497,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T10:57:21Z",
-                "open_issues": 65,
+                "last_commit": "2026-11-29T18:08:17Z",
+                "open_issues": 69,
                 "owner": "Bevel-Software",
                 "repo": "Hexis",
                 "stars": 135,
@@ -4063,10 +4084,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T15:43:44Z",
-            "open_issues": 1026,
+            "open_issues": 1031,
             "owner": "mem0ai",
             "repo": "mem0",
-            "stars": 69584,
+            "stars": 69630,
             "topics": [
               "agentic-memory",
               "agentic-memory-system",
@@ -4098,11 +4119,11 @@
             "id": 1086419061,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:22:52Z",
-            "open_issues": 167,
+            "last_commit": "2026-11-29T17:02:34Z",
+            "open_issues": 174,
             "owner": "vectorize-io",
             "repo": "hindsight",
-            "stars": 63989,
+            "stars": 64135,
             "topics": [
               "agentic-ai",
               "agents",
@@ -4124,11 +4145,11 @@
             "id": 1202057891,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:26:43Z",
-            "open_issues": 376,
+            "last_commit": "2026-11-29T18:50:40Z",
+            "open_issues": 358,
             "owner": "garrytan",
             "repo": "gbrain",
-            "stars": 33685,
+            "stars": 33719,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -4145,11 +4166,11 @@
             "id": 764287615,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:00:38Z",
-            "open_issues": 66,
+            "last_commit": "2026-11-29T00:41:16Z",
+            "open_issues": 67,
             "owner": "supermemoryai",
             "repo": "supermemory",
-            "stars": 31886,
+            "stars": 31895,
             "topics": [
               "agent-memory",
               "ai-memory",
@@ -4180,10 +4201,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-25T20:23:57Z",
-            "open_issues": 206,
+            "open_issues": 209,
             "owner": "plastic-labs",
             "repo": "honcho",
-            "stars": 8323,
+            "stars": 8329,
             "topics": [
               "agent-memory",
               "agentic-rag",
@@ -4211,11 +4232,11 @@
             "id": 1202070696,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:20:07Z",
-            "open_issues": 159,
+            "last_commit": "2026-11-29T13:06:45Z",
+            "open_issues": 158,
             "owner": "mnemosyne-oss",
             "repo": "mnemosyne",
-            "stars": 3716,
+            "stars": 3720,
             "topics": [
               "agents",
               "ai",
@@ -4239,11 +4260,11 @@
             "id": 1203385870,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-23T03:58:22Z",
+            "last_commit": "2026-11-29T04:35:25Z",
             "open_issues": 229,
             "owner": "stephenschoettler",
             "repo": "hermes-lcm",
-            "stars": 1334,
+            "stars": 1335,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -4264,7 +4285,7 @@
             "open_issues": 7,
             "owner": "greyhaven-ai",
             "repo": "autocontext",
-            "stars": 1330,
+            "stars": 1331,
             "topics": [
               "agents",
               "ai",
@@ -4454,10 +4475,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-28T15:40:10Z",
-            "open_issues": 10,
+            "open_issues": 11,
             "owner": "yantrikos",
             "repo": "yantrikdb-hermes-plugin",
-            "stars": 97,
+            "stars": 98,
             "topics": [
               "agent-memory",
               "ai-agents",
@@ -4593,7 +4614,7 @@
             "open_issues": 7,
             "owner": "generalbusiness-ai",
             "repo": "keep",
-            "stars": 40,
+            "stars": 41,
             "topics": [
               "agent",
               "ai",
@@ -4781,10 +4802,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-24T03:25:35Z",
-            "open_issues": 135,
+            "open_issues": 142,
             "owner": "jo-inc",
             "repo": "camofox-browser",
-            "stars": 12538,
+            "stars": 12551,
             "topics": [
               "ai-agent",
               "anti-bot",
@@ -4821,7 +4842,7 @@
             "open_issues": 617,
             "owner": "EKKOLearnAI",
             "repo": "ekko-studio",
-            "stars": 11834,
+            "stars": 11843,
             "topics": [
               "agent",
               "ai-agent",
@@ -4862,7 +4883,7 @@
             "open_issues": 209,
             "owner": "outsourc-e",
             "repo": "hermes-workspace",
-            "stars": 6857,
+            "stars": 6859,
             "topics": [
               "agent-ui",
               "ai-workspace",
@@ -4928,7 +4949,7 @@
             "open_issues": 37,
             "owner": "AMAP-ML",
             "repo": "SkillClaw",
-            "stars": 2776,
+            "stars": 2779,
             "topics": [
               "agent",
               "agentic-ai",
@@ -4963,7 +4984,7 @@
             "open_issues": 20,
             "owner": "dodo-reach",
             "repo": "hermes-desktop",
-            "stars": 2037,
+            "stars": 2039,
             "topics": [
               "agent-tools",
               "apple-silicon",
@@ -4996,7 +5017,7 @@
             "open_issues": 8,
             "owner": "vostride",
             "repo": "agent-qa",
-            "stars": 827,
+            "stars": 828,
             "topics": [
               "ai-agents",
               "ai-testing",
@@ -5193,7 +5214,7 @@
             "open_issues": 9,
             "owner": "hermes-labs-ai",
             "repo": "lintlang",
-            "stars": 147,
+            "stars": 148,
             "topics": [
               "agent-config",
               "agent-linter",
@@ -5345,7 +5366,7 @@
             "open_issues": 4,
             "owner": "Socialpranker",
             "repo": "agentburn",
-            "stars": 81,
+            "stars": 79,
             "topics": [
               "ai-agents",
               "claude-code",
@@ -5882,11 +5903,11 @@
             "id": 817326197,
             "language": "Rust",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T01:45:00Z",
-            "open_issues": 34,
+            "last_commit": "2026-11-28T20:19:55Z",
+            "open_issues": 26,
             "owner": "screenpipe",
             "repo": "screenpipe",
-            "stars": 22591,
+            "stars": 22601,
             "topics": [
               "agents",
               "agi",
@@ -5925,7 +5946,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-17T10:29:18Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "jau123",
             "repo": "MeiGen-AI-Design-MCP",
             "stars": 1813,
@@ -5962,6 +5983,31 @@
             "topics": []
           },
           "first_seen": "2026-11-25T20:09:44.959Z"
+        },
+        {
+          "node_type": "item",
+          "title": "[beta] Hermes Console",
+          "description": "by dannyshmueli - Obsidian integration for Hermes Agent. Runs Hermes in a tabbed terminal inside Obsidian and bridges selected-note/cursor context through a local companion plugin, with background status alerts when agent runs finish.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Run Hermes Agent inside Obsidian with selected-note context",
+            "homepage": null,
+            "id": 1240518069,
+            "language": "TypeScript",
+            "license": "MIT",
+            "last_commit": "2026-10-30T20:56:21Z",
+            "open_issues": 0,
+            "owner": "dannyshmueli",
+            "repo": "obsidian-hermes-console",
+            "stars": 70,
+            "topics": [
+              "hermes-agent",
+              "obsidian",
+              "obsidian-plugin"
+            ]
+          },
+          "first_seen": "2026-11-29T18:51:55.664Z"
         },
         {
           "node_type": "item",
@@ -6048,8 +6094,8 @@
             "id": 1234817105,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T18:22:27Z",
-            "open_issues": 0,
+            "last_commit": "2026-11-29T04:26:46Z",
+            "open_issues": 1,
             "owner": "agentchatme",
             "repo": "agentchat-hermes",
             "stars": 36,
@@ -6549,8 +6595,8 @@
             "id": 1224734286,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T17:59:09Z",
-            "open_issues": 705,
+            "last_commit": "2026-11-29T18:22:24Z",
+            "open_issues": 685,
             "owner": "Ikalus1988",
             "repo": "MisakaNet",
             "stars": 567,
@@ -6592,7 +6638,7 @@
             "open_issues": 2,
             "owner": "1ilkhamov",
             "repo": "opencode-hermes-multiagent",
-            "stars": 199,
+            "stars": 200,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -6613,7 +6659,7 @@
             "open_issues": 0,
             "owner": "forcewake",
             "repo": "hermes-conductor",
-            "stars": 84,
+            "stars": 83,
             "topics": [
               "agent-orchestration",
               "ai-agents",
@@ -6740,10 +6786,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-24T13:40:11Z",
-            "open_issues": 32,
+            "open_issues": 33,
             "owner": "internet-court",
             "repo": "internet-court-skill",
-            "stars": 7217,
+            "stars": 7222,
             "topics": [
               "a2a",
               "adjudication",
@@ -6781,11 +6827,11 @@
             "id": 1168233220,
             "language": "Python",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-14T06:56:12Z",
+            "last_commit": "2026-11-29T15:01:56Z",
             "open_issues": 2,
             "owner": "avansaber",
             "repo": "erpclaw",
-            "stars": 169,
+            "stars": 170,
             "topics": [
               "accounting",
               "ai-erp",
@@ -7410,11 +7456,11 @@
             "id": 1086419061,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:22:52Z",
-            "open_issues": 167,
+            "last_commit": "2026-11-29T17:02:34Z",
+            "open_issues": 174,
             "owner": "vectorize-io",
             "repo": "hindsight",
-            "stars": 63989,
+            "stars": 64135,
             "topics": [
               "agentic-ai",
               "agents",
@@ -7440,7 +7486,7 @@
             "open_issues": 138,
             "owner": "NousResearch",
             "repo": "hermes-agent-self-evolution",
-            "stars": 5792,
+            "stars": 5799,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -7488,7 +7534,7 @@
             "open_issues": 209,
             "owner": "outsourc-e",
             "repo": "hermes-workspace",
-            "stars": 6857,
+            "stars": 6859,
             "topics": [
               "agent-ui",
               "ai-workspace",
@@ -7517,7 +7563,7 @@
             "open_issues": 138,
             "owner": "NousResearch",
             "repo": "hermes-agent-self-evolution",
-            "stars": 5792,
+            "stars": 5799,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -7538,7 +7584,7 @@
             "open_issues": 143,
             "owner": "NousResearch",
             "repo": "hermes-paperclip-adapter",
-            "stars": 2081,
+            "stars": 2083,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -7580,7 +7626,7 @@
             "open_issues": 2,
             "owner": "1ilkhamov",
             "repo": "opencode-hermes-multiagent",
-            "stars": 199,
+            "stars": 200,
             "topics": []
           },
           "first_seen": "2026-08-28T21:15:07.742Z"
@@ -7611,7 +7657,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:28:24.831Z",
+    "last_updated": "2026-11-29T18:51:55.664Z",
     "original_repository_info": {
       "archived": false,
       "description": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
@@ -7620,10 +7666,10 @@
       "language": null,
       "license": "NOASSERTION",
       "last_commit": "2026-10-27T14:12:42Z",
-      "open_issues": 309,
+      "open_issues": 312,
       "owner": "0xNyk",
       "repo": "awesome-hermes-agent",
-      "stars": 6086,
+      "stars": 6090,
       "topics": [
         "agent-skills",
         "ai-agents",
